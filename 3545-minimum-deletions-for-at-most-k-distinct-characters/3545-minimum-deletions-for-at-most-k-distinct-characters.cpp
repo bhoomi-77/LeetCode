@@ -1,7 +1,7 @@
 class Solution {
 public:
     int minDeletion(string s, int k) {
-      unordered_map<char,int>mp;
+      map<char,int>mp;
       for(auto ch:s){
         mp[ch]++;
       }  
